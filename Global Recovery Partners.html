@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="logo.png" type="image/png">
+    <title>Global Recovery Partners</title>
+</head>
+<style>
+
+@media screen and (max-width: 800px){
+            #style{
+                display: none;
+            }
+      }
+      @media screen and (max-width: 650px){
+        button.butt{
+           margin:0px;
+        }
+        div.but-cont{
+            gap: 0px;
+        }
+        button.but{
+            margin: 0;
+        }
+        div.first-cont{
+            justify-content: space-evenly;
+        }
+    }
+
+    @media (max-width: 450px) {
+
+.first-cont h3 {
+    font-size: 18px;
+}
+
+.but {
+    font-size: 14px;
+    margin-left: 5px;
+}
+
+.as, .as1 {
+    width: 100%;
+}
+
+.servis,
+.servis1 {
+    max-width: 100%;
+}
+
+.fifth-cont p {
+    text-align: left;
+}
+}
+
+@media (max-width: 650px) {
+    h1 {
+        font-size: 36px !important;
+        line-height: 42px !important;
+        margin: 20px !important;
+    }
+
+    .minidiv {
+        flex-direction: column;
+    }
+
+    .second-cont {
+        padding: 20px;
+    }
+
+    .all-serv,
+    .all-these {
+        justify-content: center;
+        margin: 0 10px !important;
+    }
+}
+button.butt{
+           margin:0px;
+        }
+        div.but-cont{
+            gap: 0px;
+        }
+        button.but{
+            margin: 0;
+        }
+        div.first-cont{
+            justify-content: space-evenly;
+        }
+@media (max-width: 900px) {
+    .first-cont {
+        flex-direction: column;
+        gap: 10px;
+        height: auto;
+        padding: 10px;
+    }
+
+    .but-cont {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .butt {
+        margin-left: 0 !important;
+    }
+}
+    body{
+        font-family: sans-serif;
+        color: rgb(22, 22, 22);
+        scroll-behavior: smooth;
+        scroll-margin-top: 100px;
+    }
+    .logo{
+        width: 40px;
+        height: 40px;
+        background-image: linear-gradient(#03547c, #0473aa);
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2px;
+    }
+    .first-cont{
+        max-height: 70px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 15px;
+        border: none;
+        border-bottom: solid gray 1px;
+        box-shadow: 8px 8px 20px gray;
+        position: fixed;
+        top: 0%;
+        left: 0%;
+        right: 0%;
+        background-color: white;
+        z-index: 100;
+    }
+    .head{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+        flex: 0.5;
+    }
+    .but{
+        border: none;
+        background-color: transparent;
+        font-size: 16px;
+        font-weight: bold;
+        margin-left: 15px;
+    }
+    .but:hover{
+        color: #063075;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .but-cont{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+
+    }
+    .butt{
+        background-color: #03547c;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        padding: 10px 20px;
+        margin-left: 15px;
+        border: none;
+        display: flex;
+        align-items: center;
+        border-radius: 5px;
+        gap: 5px;
+        margin-left: 100px;
+    }
+    .butt:hover{
+        background-color: white;
+        color: #03547c;
+        border: #03547c, solid;
+        transform: scale(1.05);
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .butt:active{
+        transform: scale(0.95);
+    }
+    .second-cont{
+        margin-top: 100px;
+        height: fit-content;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        background-image: url(/Screenshot\ 2025-11-08\ 215047.png);
+        background-repeat: repeat;
+        background-size: auto;   
+        
+    }
+    .minidiv{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+    .mini{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+        font-weight: bold;
+        font-size: 16px;
+        border: solid 0.1px gray;
+        border-radius: 25px;
+        padding: 8px;
+        height: fit-content;
+    }
+    .based{
+        margin: 0;
+        font-size: 14px;
+    }
+    .mini1{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+        font-weight: bold;
+        font-size: 16px;
+        border: solid 0.1px gray;
+        border-radius: 25px;
+        padding:8px;
+        height: fit-content;
+        background-color: #03547c33;
+    }
+    .sec-cont{
+        text-align: center; 
+        margin: 50px; 
+    }
+    .as{
+        background-color: #03547c;
+         color: white; 
+         font-size: 16px;
+          font-weight: bold;
+        padding: 10px 20px;
+           border: none; 
+           border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+    }
+    .as:hover{
+        background-color: white; 
+        color: #03547c;
+        border: 2px solid #03547c;
+        transition: 0.3s;
+    }
+    .as1{
+        background-color: white; 
+        color: #03547c;
+         font-size: 16px; 
+         font-weight: bold;
+          padding: 10px 20px;
+          border: 2px solid #03547c;
+          border-radius: 5px;
+          cursor: pointer;
+          margin-top:  10px;
+    }
+    .as1:hover{
+        background-color: #03547c; 
+        color: white;
+        transition: 0.3s;
+    }
+    .third-cont{
+        padding: 50px;
+        text-align: center;
+        background-color: rgb(249 250 251 / var(--tw-text-opacity, 1));
+    }
+    .all-serv{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+        margin: 0px 100px 0px 100px;
+        margin: 0 20px !important;
+    }
+    .servis{
+        width: 350px;
+        background-color: white;
+        padding: 20px;
+        border-radius: 15px;
+        width: 100% !important;
+        max-width: 350px;
+    }
+    .servis:hover{
+        box-shadow: 8px 8px 20px gray;
+        transition: 0.3s;
+        cursor: pointer;
+        font-size: large;
+    }
+    .xheni{
+        width: 450px;
+        display: flex;
+        color: white;
+        text-align: center;
+        opacity: 1;
+        transition: opacity 0.5s ease;
+        flex-direction: column;
+    }
+    .round{
+        background-color: #063075;
+        padding: 20px;
+    }
+
+    .kate{
+        width: 200px;
+        height: 200px;
+        border-radius: 10%;
+    }
+    .fourth-cont{
+        padding: 50px; 
+        text-align: center;
+    }
+    .servis1{
+        width: 300px;
+        background-color: white;
+        padding: 20px;
+        border-radius: 15px;
+        margin: auto;
+        margin-top: 50px;
+        border: darkgray solid 1px;
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+        width: 100% !important;
+        max-width: 300px;
+    }
+    .wass{
+        background-color: #03547c6c; 
+        border-radius: 10%; 
+        width: 64px;
+        height:64px;
+        display: flex;
+        align-items: center;
+        justify-content: center; 
+        margin-bottom: 15px;
+    }
+
+    .servis1:hover .wass{
+        transition: 0.3s;
+        background-color: #03547c;
+    }
+    .wass:hover .magn{
+        transition: 0.3s;
+        color: white;
+    }
+    .bubble{
+        width: 100px;
+        height: 100px;
+        background-color: #03547c;
+        border-top-left-radius: 13px;
+        border-bottom-right-radius: 100%;
+        position: absolute;
+        margin-left: -20px;
+        margin-top: -20px;
+        opacity: 0.3;
+        align-self: baseline;
+    }
+
+    .ii{
+        margin: 5px 0px 15px 0px;
+        font-size: 23px;
+    }
+
+    .k{
+        color: rgb(75 85 99 / var(--tw-text-opacity, 1));
+        font-size: 15px; 
+        line-height: 1.5; 
+        margin: 5px;
+    }
+    .servis1:hover{
+        box-shadow: 8px 8px 20px gray;
+        transition: 0.3s;
+        cursor: pointer;
+        font-size: large;
+
+    }
+    .all-tog{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .fifth-cont{
+        padding: 50px; 
+        background-color: rgb(249 250 251 / var(--tw-text-opacity, 1));
+    }
+    .why{
+        font-weight: bold;
+        font-size: 55px;
+        margin: 5px;
+        text-align: start;
+    }
+    .these{
+        display: flex;
+        flex-direction: column;
+        align-items: baseline;
+        justify-content: baseline;
+    }
+    .all-these{
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+        margin: 0px 100px 20px 100px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin: 0 20px !important;
+    }
+    .keke{
+        display: flex; 
+        flex-direction: column; 
+        gap: 20px; 
+        margin-top: 50px; 
+        width: 100%; 
+        max-width: 600px; 
+        background-color: white; 
+        border-radius: 10px; 
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); 
+        padding: 20px;
+        justify-content: space-around;
+    }
+    .sixth-cont{
+        padding: 30px 50px 50px 50px; 
+        background-color: rgb(249, 250, 251); 
+        text-align: center;
+        display: flex;
+        justify-content: center;
+    }
+    .border{
+        border: solid gray 1px;
+        border-radius: 10px;
+        padding: 20px;
+        margin: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        width: fit-content;
+    }
+    .form{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+        justify-content: center;
+    }
+    .conta{
+        width: 100%; 
+        padding: 15px;
+        background-color:#03547c;
+        color: white;
+         font-size: 16px; 
+        font-weight: bold; 
+        border: none; 
+        border-radius: 5px;
+         cursor: pointer;
+    }
+    .conta:hover{
+        background-color: white; 
+        color: #03547c; 
+        border: 2px solid #03547c; 
+        transition: 0.3s;
+    }
+    .conta:active{
+        transform: scale(0.95);
+    }
+    .seventh-cont{
+        padding: 50px;
+        text-align: center;
+        color: white;
+    }
+    .f{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+ 
+    }
+    .fa{
+        display: flex;
+        flex-direction: column;
+    }
+    .fl{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+    }
+  
+    .viza{
+        margin: 0% 5% 0% 5%;
+        border-bottom: solid lightgray 0.1px;
+    }
+    .lulu:hover{
+        cursor: pointer;
+        color: #03547c;
+        transition: 0.3s;
+    }
+</style>
+<body>
+    <div class="first-cont">
+        <div class="head">
+            <div class="logo">
+            <h3 style="color: white; margin: 0;">GR</h3>
+        </div>
+            <h3 id="style">Global Recovery Partners</h3>
+        </div>
+    <div class="but-cont">
+        <button class="but" onclick="document.querySelector('.second-cont').scrollIntoView({ behavior: 'smooth' });">Home</button>
+        <button class="but" onclick="document.querySelector('.third-cont').scrollIntoView({ behavior: 'smooth' });">Services</button>
+        <button class="but" onclick="document.querySelector('.fourth-cont').scrollIntoView({ behavior: 'smooth' });">Why Us</button>
+        <button class="but" onclick="window.location.href='team1.html'">Team</button>
+        <button class="butt" onclick="document.querySelector('.sixth-cont').scrollIntoView({ behavior: 'smooth' });">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+             class="lucide lucide-phone w-4 h-4 mr-2 group-hover:rotate-12 transition-transform"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>Get Started</button>
+    </div></div>
+</div>
+<div class="second-cont" id="second-cont">
+    <div class="sec-cont">
+        <div class="minidiv">
+            <div class="mini">
+            <svg xmlns="http://www.w3.org/2000/svg" style="color:#03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield w-4 h-4 text-primary"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg>
+            <p class="based">Based In Toronto, Canada</p>
+        </div>
+            <div class="mini1">
+                <svg xmlns="http://www.w3.org/2000/svg" style="color:#03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users w-4 h-4 text-primary"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                <p class="based">20 Employees Ready to Help</p></div>
+            </div>
+        <h1 style="font-size: 68px; font-weight: bold;margin: 50px; line-height: 75px; color: black;">Repossess What Has <strong style="color: #03547c;"><br>Been Lost
+        </strong></h1>
+        <p style="font-size: 18px; color: #444; margin: 20px 0;">
+            Expert financial recovery services with a proven track record across international markets. 
+            We deliver results where others fall short.
+        </p>
+        <div style="display: flex; justify-content: center; gap: 20px; margin: 30px 0;">
+            <button class="as" >
+                Start Your Recovery →
+            </button>
+            <button class="as1">
+                View Our Process
+            </button>
+        </div>
+        <div style="display: flex; justify-content: center; gap: 40px; margin-top: 50px;">
+            <div style="text-align: center;">
+                <h2 style="font-size: 36px; color: #03547c; margin: 5px;">98%</h2>
+                <p style="font-size: 16px; color: #444;">Success Rate</p>
+            </div>
+            <div style="text-align: center;">
+                <h2 style="font-size: 36px; color: #03547c; margin: 5px;">$2.5B+</h2>
+                <p style="font-size: 16px; color: #444;">Recovered</p>
+            </div>
+            <div style="text-align: center;">
+                <h2 style="font-size: 36px; color: #03547c; margin: 5px;">45+</h2>
+                <p style="font-size: 16px; color: #444;">Countries</p>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<div class="third-cont" id="third-cont">
+    <h1 style="text-align: center; font-size: 45px;">Comprehensive Recovery Solutions</h1>
+    <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 20px;line-height: 1.75rem;">
+        End-to-end recovery services tailored to your unique needs and challenges.</p>
+        <div class="all-serv">
+        <div class="servis">
+            <div style="background-image: linear-gradient(#03547c, #0473aa); border-radius: 50%; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                <svg xmlns="http://www.w3.org/2000/svg" style="color: white;" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-dollar-sign w-6 h-6 text-primary-foreground"><line x1="12" x2="12" y1="2" y2="22"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+            </div>
+            <h3>Debt Recovery</h3>
+            <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 15px; line-height: 1.5; text-align: center;">Strategic collection services for outstanding debts across corporate and individual portfolios.</p>
+        </div>
+        <div class="servis">
+            <div style="background-image: linear-gradient(#03547c, #0473aa); border-radius: 50%; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                <svg xmlns="http://www.w3.org/2000/svg" style="color: white;" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building2 w-6 h-6 text-primary-foreground"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path><path d="M10 6h4"></path><path d="M10 10h4"></path><path d="M10 14h4"></path><path d="M10 18h4"></path></svg>
+            </div>
+            <h3>Asset Recovery</h3>
+            <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 15px; line-height: 1.5; text-align: center;">Comprehensive asset tracing and recovery for businesses and financial institutions worldwide.
+            </p>
+            
+        </div>
+        <div class="servis">
+            <div style="background-image: linear-gradient(#03547c, #0473aa); border-radius: 50%; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                <svg xmlns="http://www.w3.org/2000/svg" style="color: white;" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-8 w-8 text-white" data-lov-id="src/components/Services.tsx:63:18" data-lov-name="service.icon" data-component-path="src/components/Services.tsx" data-component-line="63" data-component-file="Services.tsx" data-component-name="service.icon" data-component-content="%7B%22className%22%3A%22h-8%20w-8%20text-white%22%7D"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Fraud Investigation</h3>
+            <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 15px; line-height: 1.5; text-align: center;">Expert fraud detection and investigation services to protect your financial interests.</p>
+           
+        </div>
+        <div class="servis">
+            <div style="background-image: linear-gradient(#03547c, #0473aa); border-radius: 50%; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                <svg xmlns="http://www.w3.org/2000/svg" style="color: white;" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up w-6 h-6 text-primary-foreground"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>    
+            </div>
+            <h3>Portfolio Management</h3>
+            <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 15px; line-height: 1.5; text-align: center;">Optimize your recovery portfolio with data-driven strategies and real-time insights.</p>
+
+        </div>
+        <div class="servis">
+            <div style="background-image: linear-gradient(#03547c, #0473aa); border-radius: 50%; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                <svg xmlns="http://www.w3.org/2000/svg"  style="color: white;" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scale w-6 h-6 text-primary-foreground"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="M7 21h10"></path><path d="M12 3v18"></path><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path></svg>
+                </div>
+            <h3>Legal Support</h3>
+            <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 15px; line-height: 1.5; text-align: center;">Full legal backing with international expertise in recovery litigation and enforcement.</p>
+      
+        </div>
+        <div class="servis">
+            <div style="background-image: linear-gradient(#03547c, #0473aa); border-radius: 50%; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+                <svg xmlns="http://www.w3.org/2000/svg" style="color: white;" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe w-6 h-6 text-primary-foreground"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+                </div>
+            <h3>International Recovery</h3>
+            <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 15px; line-height: 1.5; text-align: center;">Cross-border recovery solutions leveraging our global network and local expertise.</p>
+        </div>
+    </div>
+</div>
+<div class="fourth-cont" id="fourth-cont">
+<h1 style="text-align: center; font-size: 45px;">The GRP Recovery Framework</h1>
+<p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 20px;line-height: 1.75rem;">
+    A battle-tested methodology designed to accelerate results while reducing overhead</p>
+    <div class="all-tog">
+    <div class="servis1">
+        <div class="bubble"></div>
+      <div class="wass">
+        <svg xmlns="http://www.w3.org/2000/svg" class="magn" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search w-6 h-6 text-primary group-hover:text-primary-foreground transition-colors"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>   
+    </div>
+        <h3 class="ii">Analysis</h3>
+        <p class="k">Comprehensive case review and asset investigation to determine optimal recovery strategy.</p>
+    </div>
+    <div class="servis1">
+        <div class="bubble"></div>
+      <div class="wass">
+        <svg xmlns="http://www.w3.org/2000/svg" class="magn" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text w-6 h-6 text-primary group-hover:text-primary-foreground transition-colors"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>   
+    </div>
+        <h3 class="ii">Strategy</h3>
+        <p class="k">Custom recovery plan development with clear milestones and success metrics.</p>
+    </div>
+    <div class="servis1">
+        <div class="bubble"></div>
+      <div class="wass">
+        <svg xmlns="http://www.w3.org/2000/svg" class="magn" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target w-6 h-6 text-primary group-hover:text-primary-foreground transition-colors"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+    </div>
+        <h3 class="ii">Execution</h3>
+        <p class="k">Professional engagement with debtors using proven negotiation and legal tactics.</p>
+    </div>
+    <div class="servis1">
+        <div class="bubble"></div>
+      <div class="wass">
+        <svg xmlns="http://www.w3.org/2000/svg" class="magn" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check-big w-6 h-6 text-primary group-hover:text-primary-foreground transition-colors"><path d="M21.801 10A10 10 0 1 1 17 3.335"></path><path d="m9 11 3 3L22 4"></path></svg> 
+    </div>
+        <h3 class="ii">Recovery</h3>
+        <p class="k">Successful fund retrieval and transparent reporting throughout the entire process.</p>
+    </div>
+</div>
+</div>
+<div class="fifth-cont" id="fifth-cont">
+    <div class="all-these">
+        <div class="these">
+    <p class="why">Why Partner With GRP?</p>
+    <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 20px;line-height: 1.75rem;">
+        We merge advanced analytics with seasoned professionals to achieve<br> recovery results that surpass industry standards.</p>
+        <div style="gap: 15px; display: flex; flex-direction: column;">
+        <div style="display: flex;">
+        <div style="background-image: linear-gradient(#03547c, #0473aa); border-radius: 15px; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center;">
+            <svg xmlns="http://www.w3.org/2000/svg" style="color: white;" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award w-6 h-6 text-primary-foreground"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg>
+            </div>
+            <div style="display: flex; flex-direction: column; margin-left: 10px; gap: 7px;">
+            <p style="font-size: 22px; color: black;margin: 0px; font-weight: bold;">Industry Expertise</p>
+            <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 17px; line-height: 1.75rem;margin: 0;">15+ years of proven excellence in financial recovery across all sectors and markets.</p>
+        </div>
+        </div>
+        <div style="display: flex;">
+            <div style="background-image: linear-gradient(#03547c, #0473aa); border-radius: 15px; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center;">
+                <svg xmlns="http://www.w3.org/2000/svg" style="color: white;" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock w-6 h-6 text-primary-foreground"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div style="display: flex; flex-direction: column; margin-left: 10px; gap: 7px;">
+                <p style="font-size: 22px; color: black;margin: 0px; font-weight: bold;">Rapid Response</p>
+                <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 17px; line-height: 1.75rem;margin: 0;">Average case initiation within 24 hours, ensuring time-sensitive opportunities aren't lost.</p>
+            </div>
+            </div>
+            <div style="display: flex;">
+                <div style="background-image: linear-gradient(#03547c, #0473aa); border-radius: 15px; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center;">
+                    <svg xmlns="http://www.w3.org/2000/svg" style="color: white;" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award w-6 h-6 text-primary-foreground"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg>
+                    </div>
+                    <div style="display: flex; flex-direction: column; margin-left: 10px; gap: 7px;">
+                    <p style="font-size: 22px; color: black;margin: 0px; font-weight: bold;">Compliance First</p>
+                    <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 17px; line-height: 1.75rem;margin: 0;">Full regulatory compliance and ethical practices across all jurisdictions we operate in.</p>
+                </div>
+                </div>
+                <div style="display: flex;">
+                    <div style="background-image: linear-gradient(#03547c, #0473aa); border-radius: 15px; width: 64px; height: 64px; display: flex; align-items: center; justify-content: center;">
+                        <svg xmlns="http://www.w3.org/2000/svg" style="color: white;" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award w-6 h-6 text-primary-foreground"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg>
+                        </div>
+                        <div style="display: flex; flex-direction: column; margin-left: 10px; gap: 7px;">
+                        <p style="font-size: 22px; color: black;margin: 0px; font-weight: bold;">Results Driven</p>
+                        <p style="color: rgb(75 85 99 / var(--tw-text-opacity, 1)); font-size: 17px; line-height: 1.75rem;margin: 0;">Performance-based model aligned with your success - we only win when you win.</p>
+                    </div>
+                    </div>
+                </div>
+    </div>
+    <div class="keke">
+        <div style=" margin-bottom: 20px;">
+            <h2 style="font-size: 36px; color: #03547c; margin: 0; font-weight: bold; display: inline-block;">98%</h2>
+            <p style="font-size: 16px; color: #444 ; display: inline-block; margin: 5px;">Average Success Rate</p>
+            <div style="background-color: #e0e0e0; height: 15px; border-radius: 10px; overflow: hidden; margin-top: 10px;">
+                <div style="width: 98%; background-color: #03547c; height: 100%;"></div>
+            </div>
+        </div>
+        <div style="margin-bottom: 20px;">
+            <h2 style="font-size: 36px; color: #03547c; margin: 0; display: inline-block;">45</h2>
+            <p style="font-size: 16px; color: #444; display: inline-block; margin: 5px;">Days Average Recovery Time</p>
+            <div style="background-color: #e0e0e0; height: 15px; border-radius: 10px; overflow: hidden;">
+                <div style="width: 75%; background-color: #03547c; height: 100%;"></div>
+            </div>
+        </div>
+        <div>
+            <h2 style="font-size: 36px; color: #03547c; margin: 0; display: inline-block;">$2.5B+</h2>
+            <p style="font-size: 16px; color: #444; margin: 5px; display: inline-block;">Total Recovered</p>
+            <div style="background-color: #e0e0e0; height: 15px; border-radius: 10px; overflow: hidden; margin-top: 10px;">
+                <div style="width: 100%; background-color: #03547c; height: 100%;"></div>
+            </div>
+        </div>
+    </div>
+       
+    </div>
+    </div>
+</div>          
+</div>
+<div class="sixth-cont" id="sixth-cont">
+    <div class="border">
+    <h1 style="font-size: 45px; font-weight: bold; color: black;">Let's Start Your Recovery Journey</h1>
+    <p style="font-size: 18px; color: #444; margin: 0px;">
+        Receive a complimentary case evaluation from our specialized recovery team
+    </p>
+    <div style="display: flex; justify-content: space-evenly;">
+        <div style="background-color: #f9f9f9; padding: 20px; border-radius: 10px; display: flex; align-items: center; gap: 10px;">
+            <svg xmlns="http://www.w3.org/2000/svg" style="color: #03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <p style="margin: 0; font-size: 16px; font-weight: bold;">+1 (800) 555-0123</p>
+        </div>
+        <div style="background-color: #f9f9f9; padding: 20px; border-radius: 10px; display: flex; align-items: center; gap: 10px;">
+            <svg xmlns="http://www.w3.org/2000/svg" style="color: #03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            <p style="margin: 0; font-size: 16px; font-weight: bold;">recovery@grpartners.com</p>
+        </div>
+    </div>
+    <form class="from" style="max-width: 600px; margin: auto; text-align: left;">
+        <div style="display: flex; gap: 20px; margin-bottom: 20px;">
+            <div style="flex: 1;">
+                <label for="name" style="font-size: 14px; font-weight: bold; color: #444;">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+            </div>
+            <div style="flex: 1;">
+                <label for="number" style="font-size: 14px; font-weight: bold; color: #444;">Phone Number</label>
+                <input type="text" id="number" name="number" placeholder="+1 (555) 000-0000" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+            </div>
+        </div>
+        <div style="display: flex; gap: 20px; margin-bottom: 20px;">
+            <div style="flex: 1;">
+                <label for="email" style="font-size: 14px; font-weight: bold; color: #444;">Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+            </div>
+            <div style="flex: 1;">
+                <label for="amount-lost" style="font-size: 14px; font-weight: bold; color: #444;">How Much Have You Lost?</label>
+                <input type="text" id="amount-lost" name="amount-lost" placeholder="$50,000" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+            </div>
+        </div>
+        <div style="margin-bottom: 20px;">
+            <label for="loss-type" style="font-size: 14px; font-weight: bold; color: #444;">How Did You Lose It?</label>
+            <select id="loss-type" name="loss-type" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px;">
+                <option value="">Select how you lost your assets</option>
+                <option value="fraud">Fraud</option>
+                <option value="investment">Investment Loss</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        <div style="margin-bottom: 20px;">
+            <label for="message" style="font-size: 14px; font-weight: bold; color: #444;">Message</label>
+            <textarea id="message" name="message" placeholder="Please describe your situation in detail..." style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; height: 100px;"></textarea>
+        </div>
+        <button class="conta" type="submit" onclick="sendEmail()">
+            Submit Case for Review →
+        </button>
+    </form>
+</div>
+</div>
+<div class="seventh-cont" id="seventh-cont">
+    <div class="fl">
+        <div class="fa">
+            <div class="f">
+                <div class="logo">
+                    <h3 style="color: white; margin: 0;">GR</h3>
+                </div>
+                <h3 style="margin-left: 10px; color: black;">Global Recovery Partners</h3>
+            </div>
+            <p style="color: #444; margin-top: 10px;">
+                Leading the industry in professional financial recovery services worldwide.
+            </p>
+        </div>
+        <div class="fa">
+            <h3 style="color: black; margin: 3px;">Services</h3>
+            <ul style="list-style: none; padding: 0; color: #444;">
+                <li onclick="document.querySelector('.third-cont').scrollIntoView({ behavior: 'smooth' });" class="lulu">Debt Recovery</li>
+                <li onclick="document.querySelector('.third-cont').scrollIntoView({ behavior: 'smooth' });" class="lulu">Asset Recovery</li>
+                <li onclick="document.querySelector('.third-cont').scrollIntoView({ behavior: 'smooth' });" class="lulu">Fraud Investigation</li>
+                <li onclick="document.querySelector('.third-cont').scrollIntoView({ behavior: 'smooth' });" class="lulu">Legal Support</li>
+            </ul>
+        </div>
+        <div class="fa">
+            <h3 style="color: black; margin: 3px;">Company</h3>
+            <ul style="list-style: none; padding: 0; color: #444;">
+                <li class="lulu" onclick="document.querySelector('.fourth-cont').scrollIntoView({ behavior: 'smooth' });">About Us</li>
+                <li class="lulu" >Our Team</li>
+                <li class="lulu" onclick="document.querySelector('.fourth-cont').scrollIntoView({ behavior: 'smooth' });">Careers</li>
+                <li class="lulu" onclick="document.querySelector('.third-cont').scrollIntoView({ behavior: 'smooth' });">Case Studies</li>
+            </ul>
+        </div>
+        <div class="fa">
+            <h3 style="color: black; margin: 3px;">Contact</h3>
+            <ul style="list-style: none; padding: 0; color: #444;">
+                <div style="display: flex; gap: 10px; margin: 5px;">
+                <svg xmlns="http://www.w3.org/2000/svg" style="color: #03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-4 h-4 text-primary"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <li>+1 (800) 555-0123</li>
+                </div>
+                <div style="display: flex; gap: 10px; margin: 5px;">
+                <svg xmlns="http://www.w3.org/2000/svg" style="color: #03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-primary"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                <li>recovery@grpartners.com</li>
+            </div>
+            <div style="display: flex; gap: 10px; margin: 5px;">
+            <svg xmlns="http://www.w3.org/2000/svg" style="color: #03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-primary"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <li>New York, NY</li>
+            </div>
+            </ul>
+        </div>
+    </div>
+    <div class="viza"></div>
+    <p style="color: #444; font-size: 14px; margin-top: 20px;">
+        © 2024 Global Recovery Partners. All rights reserved.
+    </p>
+</div>
+
+</body>
+<script type="text/javascript"
+    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+    function sendEmail() {
+    const emerInput = document.getElementById('name');
+    const emailiInput = document.getElementById('email');
+    const numberInput = document.getElementById('phone');
+    const amountInput = document.getElementById('amount-lost');
+    const subjectInput = document.getElementById('loss-type');
+    const messageInput = document.getElementById('message');
+
+    const emer = emerInput.value;
+    const phone = numberInput.value;
+    const emaili = emailiInput.value;
+    const amount = amountInput.value;
+    const subjekti = subjectInput.value;
+    const mesazhi = messageInput.value;
+
+    var emailData = {
+        to_email: "support@financialdepartment.com",
+        from_name: emer,
+        phone: phone,
+        email: emaili,
+        amount, amount,
+        subject: subjekti,
+        message: mesazhi,
+    };
+
+    emailjs.init('G5aOS9meuYAwRB8GS');
+
+    emailjs.send("service_y3luo5v","template_7cn74ol", emailData)
+        .then(function (response) {
+            console.log('SUCCESS!', response.status, response.text);
+            alert("Email sent successfully!");
+        }, function (error) {
+            console.log('FAILED...', error);
+            alert("Failed to send email. Please try again.");
+        });
+}
+
+function Enter(event) {
+    if (event.key === 'Enter') {
+        sendEmail();
+        setTimeout(() => {
+            document.querySelectorAll('input').forEach(input => {
+                input.value = "";
+            });
+        }, 2000);
+    }
+}
+</script>
+</html>

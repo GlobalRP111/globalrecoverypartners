@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="logo.png" type="image/png">
+    <title>Our Team</title>
+</head>
+<style>
+      @media screen and (max-width: 800px){
+            #style{
+                display: none;
+            }
+      }
+      @media screen and (max-width: 650px){
+        button.butt{
+           margin:0px;
+        }
+        div.but-cont{
+            gap: 0px;
+        }
+        button.but{
+            margin: 0;
+        }
+        div.first-cont{
+            justify-content: space-evenly;
+        }
+    }
+
+    @media screen and (max-width: 380px){
+        button.butt{
+            display: none;
+        }
+    }
+
+    body{
+        font-family: sans-serif;
+        color: rgb(22, 22, 22);
+        scroll-behavior: smooth;
+        scroll-margin-top: 100px;
+    }
+    .logo{
+        width: 40px;
+        height: 40px;
+        background-image: linear-gradient(#03547c, #0473aa);
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2px;
+    }
+    .first-cont{
+        max-height: 70px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 15px;
+        border: none;
+        border-bottom: solid gray 1px;
+        box-shadow: 8px 8px 20px gray;
+        position: fixed;
+        top: 0%;
+        left: 0%;
+        right: 0%;
+        background-color: white;
+        z-index: 100;
+    }
+    .head{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+        flex: 0.5;
+    }
+    .but{
+        border: none;
+        background-color: transparent;
+        font-size: 16px;
+        font-weight: bold;
+        margin-left: 15px;
+    }
+    .but:hover{
+        color: #063075;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .but-cont{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+
+    }
+    .butt{
+        background-color: #03547c;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        padding: 10px 20px;
+        margin-left: 15px;
+        border: none;
+        display: flex;
+        align-items: center;
+        border-radius: 5px;
+        gap: 5px;
+        margin-left: 100px;
+    }
+    .butt:hover{
+        background-color: white;
+        color: #03547c;
+        border: #03547c, solid;
+        transform: scale(1.05);
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .butt:active{
+        transform: scale(0.95);
+    }
+    .sec-cont{
+        margin-top: 100px;
+        height: fit-content;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        background-color: aliceblue;   
+    }
+    .minidiv{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+    .mini{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+        font-weight: bold;
+        font-size: 16px;
+        border: solid 0.1px gray;
+        border-radius: 25px;
+        padding: 8px;
+        height: fit-content;
+    }
+    .based{
+        margin: 0;
+        font-size: 14px;
+    }
+    .mini1{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5px;
+        font-weight: bold;
+        font-size: 16px;
+        border: solid 0.1px gray;
+        border-radius: 25px;
+        padding:8px;
+        height: fit-content;
+        background-color: #03547c33;
+    }
+    .xheni{
+        width: 300px;
+        display: flex;
+        color: white;
+        text-align: center;
+        opacity: 1;
+        transition: opacity 0.5s ease;
+        flex-direction: column;
+
+    }
+    .round{
+        background-color: rgba(19, 18, 44, 0.932);
+        padding: 20px;
+    }
+
+    .kate{
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+    }
+    .gjera{
+        color: black;
+        text-align: start;
+        border: solid lightgray 1px;
+        padding: 15px;
+        border-top: none;
+    }
+    .one{
+        background-color: #b69d74;
+        width: fit-content;
+        border-radius: 15px;
+        padding: 5px 15px;
+        font-size: 12px;
+        color: rgba(19, 18, 44, 0.932)
+    }
+    .one:hover{
+        opacity: 0.8;
+        transition: 0.3s;
+        cursor: pointer;
+    }
+    li{
+        line-height: 1.5;
+        color: rgba(19, 18, 44, 0.932);
+    }
+    li::marker{
+        color: #b69d74;
+    }
+    .hidden {
+    display: none !important;
+    opacity: 0;
+}
+.third-cont{
+        padding: 50px;
+        text-align: center;
+        background-color: rgb(249 250 251 / var(--tw-text-opacity, 1));
+    }
+    .press{
+        background-color:white;
+        max-width: 300px;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .image{
+        padding: 10px;
+        max-width: 300px;
+    }
+    .mich{
+        width: 90%;
+        height: auto;
+        border-radius: 15px;
+    }
+    .base{
+        display: flex;
+        flex-direction: column;
+        align-items: baseline;
+        text-align: start;
+        padding: 0px 0px 10px 25px;
+    }
+    .line{
+        border: none;
+        border-bottom: solid lightgray 1px;
+        margin: 0px 15px 10px 15px;
+        padding: 0px 15px 10px 15px;
+    }
+    .keke:hover{
+        color: #03547c;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .everything{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 50px;
+        flex-wrap: wrap;
+    }
+    .seventh-cont{
+        padding: 50px;
+        text-align: center;
+
+        color: white;
+    }
+    .f{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+    .fa{
+        display: flex;
+        flex-direction: column;
+    }
+    .fl{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+    }
+  
+    .viza{
+        margin: 0% 5% 0% 5%;
+        border-bottom: solid lightgray 0.1px;
+    }
+    .lulu:hover{
+        cursor: pointer;
+        color: #03547c;
+        transition: 0.3s;
+    }
+</style>
+<body>
+    <div class="first-cont">
+        <div class="head">
+            <div class="logo">
+            <h3 style="color: white; margin: 0;" >GR</h3>
+        </div>
+            <h3 id="style">Global Recovery Partners</h3>
+        </div>
+    <div class="but-cont">
+        <button class="but" onclick="window.location.href='Global Recovery Partners.html'">Home</button>
+        <button class="but" onclick="window.location.href='Global Recovery Partners.html#third-cont'">Services</button>
+        <button class="but" onclick="window.location.href='Global Recovery Partners.html#fourth-cont'">Why Us</button>
+        <button class="but" onclick="window.open('team1.html')">Team</button>
+        <button class="butt" onclick="window.location.href='Global Recovery Partners.html#sixth-cont'">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+             class="lucide lucide-phone w-4 h-4 mr-2 group-hover:rotate-12 transition-transform"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>Get Started</button>
+    </div></div>
+    <div class="sec-cont">
+        <div class="minidiv">
+            <div class="mini1">
+                <svg xmlns="http://www.w3.org/2000/svg" style="color:#03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users w-4 h-4 text-primary"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                <p class="based">20 Dedicated Professionals</p></div>
+            </div>
+            <h1 style="font-size: 68px; font-weight: bold;margin: 50px; line-height: 75px; color: black; text-align: center; margin: 25px 5px 5px 5px;">Meet Our <a style="color: #03547c;">Expert Team</a></h1>
+            <p style="font-size: 18px; color: #444; margin: 20px 0; text-align: center; line-height: 35px;">
+                Our Toronto-based team of recovery specialists brings decades of combined><br> experience in financial forensics, legal expertise, and fraud investigation to help you <br>recover your assets.
+            </p>
+        </div>
+        <div class="third-cont">
+            <div class="everything">
+           <div class="press">
+            <div class="image">
+                <img src="Michael.jpeg" alt="Michael" class="mich">
+            </div>
+            <div class="base">
+            <p style="font-size: 18px; font-weight: bold; margin: 0;">David Richardson</p>
+            <p style="font-size: 15px; font-weight: bold; margin: 5px 0px 0px 0px; color: #0473aa;">CEO & Founder</p>
+            <p style="font-size: 14px;  margin: 5px 0px 0px 0px; color: #444">International Fraud Recovery</p>
+        </div>
+        <hr class="line">
+        <div style="display: flex; flex-direction: row; padding: 0px 15px 15px 15px; gap: 15px; align-items: center;">
+            <a style="color: black" href="mailto:testtext@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"  class="keke" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-muted-foreground group-hover/icon:text-primary transition-colors"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="tel:+1234567890" style="color: black;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="keke" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-6 h-6 text-primary-foreground"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            </div>
+           </div>
+           <div class="press">
+            <div class="image">
+                <img src="Michael.jpeg" alt="Michael" class="mich">
+            </div>
+            <div class="base">
+            <p style="font-size: 18px; font-weight: bold; margin: 0;">David Richardson</p>
+            <p style="font-size: 15px; font-weight: bold; margin: 5px 0px 0px 0px; color: #0473aa;">CEO & Founder</p>
+            <p style="font-size: 14px;  margin: 5px 0px 0px 0px; color: #444">International Fraud Recovery</p>
+        </div>
+        <hr class="line">
+        <div style="display: flex; flex-direction: row; padding: 0px 15px 15px 15px; gap: 15px; align-items: center;">
+            <a style="color: black" href="mailto:testtext@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"  class="keke" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-muted-foreground group-hover/icon:text-primary transition-colors"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="tel:+1234567890" style="color: black;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="keke" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-6 h-6 text-primary-foreground"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            </div>
+           </div>
+           <div class="press">
+            <div class="image">
+                <img src="Michael.jpeg" alt="Michael" class="mich">
+            </div>
+            <div class="base">
+            <p style="font-size: 18px; font-weight: bold; margin: 0;">David Richardson</p>
+            <p style="font-size: 15px; font-weight: bold; margin: 5px 0px 0px 0px; color: #0473aa;">CEO & Founder</p>
+            <p style="font-size: 14px;  margin: 5px 0px 0px 0px; color: #444">International Fraud Recovery</p>
+        </div>
+        <hr class="line">
+        <div style="display: flex; flex-direction: row; padding: 0px 15px 15px 15px; gap: 15px; align-items: center;">
+            <a style="color: black" href="mailto:testtext@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"  class="keke" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-muted-foreground group-hover/icon:text-primary transition-colors"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="tel:+1234567890" style="color: black;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="keke" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-6 h-6 text-primary-foreground"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            </div>
+           </div>
+           <div class="press">
+            <div class="image">
+                <img src="Michael.jpeg" alt="Michael" class="mich">
+            </div>
+            <div class="base">
+            <p style="font-size: 18px; font-weight: bold; margin: 0;">David Richardson</p>
+            <p style="font-size: 15px; font-weight: bold; margin: 5px 0px 0px 0px; color: #0473aa;">CEO & Founder</p>
+            <p style="font-size: 14px;  margin: 5px 0px 0px 0px; color: #444">International Fraud Recovery</p>
+        </div>
+        <hr class="line">
+        <div style="display: flex; flex-direction: row; padding: 0px 15px 15px 15px; gap: 15px; align-items: center;">
+            <a style="color: black" href="mailto:testtext@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"  class="keke" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-muted-foreground group-hover/icon:text-primary transition-colors"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="tel:+1234567890" style="color: black;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="keke" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-6 h-6 text-primary-foreground"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            </div>
+           </div>
+           <div class="press">
+            <div class="image">
+                <img src="Michael.jpeg" alt="Michael" class="mich">
+            </div>
+            <div class="base">
+            <p style="font-size: 18px; font-weight: bold; margin: 0;">David Richardson</p>
+            <p style="font-size: 15px; font-weight: bold; margin: 5px 0px 0px 0px; color: #0473aa;">CEO & Founder</p>
+            <p style="font-size: 14px;  margin: 5px 0px 0px 0px; color: #444">International Fraud Recovery</p>
+        </div>
+        <hr class="line">
+        <div style="display: flex; flex-direction: row; padding: 0px 15px 15px 15px; gap: 15px; align-items: center;">
+            <a style="color: black" href="mailto:testtext@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"  class="keke" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-muted-foreground group-hover/icon:text-primary transition-colors"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="tel:+1234567890" style="color: black;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="keke" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-6 h-6 text-primary-foreground"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            </div>
+           </div>
+           <div class="press">
+            <div class="image">
+                <img src="Michael.jpeg" alt="Michael" class="mich">
+            </div>
+            <div class="base">
+            <p style="font-size: 18px; font-weight: bold; margin: 0;">David Richardson</p>
+            <p style="font-size: 15px; font-weight: bold; margin: 5px 0px 0px 0px; color: #0473aa;">CEO & Founder</p>
+            <p style="font-size: 14px;  margin: 5px 0px 0px 0px; color: #444">International Fraud Recovery</p>
+        </div>
+        <hr class="line">
+        <div style="display: flex; flex-direction: row; padding: 0px 15px 15px 15px; gap: 15px; align-items: center;">
+            <a style="color: black" href="mailto:testtext@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"  class="keke" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-muted-foreground group-hover/icon:text-primary transition-colors"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="tel:+1234567890" style="color: black;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="keke" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-6 h-6 text-primary-foreground"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            </div>
+           </div>
+           <div class="press">
+            <div class="image">
+                <img src="Michael.jpeg" alt="Michael" class="mich">
+            </div>
+            <div class="base">
+            <p style="font-size: 18px; font-weight: bold; margin: 0;">David Richardson</p>
+            <p style="font-size: 15px; font-weight: bold; margin: 5px 0px 0px 0px; color: #0473aa;">CEO & Founder</p>
+            <p style="font-size: 14px;  margin: 5px 0px 0px 0px; color: #444">International Fraud Recovery</p>
+        </div>
+        <hr class="line">
+        <div style="display: flex; flex-direction: row; padding: 0px 15px 15px 15px; gap: 15px; align-items: center;">
+            <a style="color: black" href="mailto:testtext@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"  class="keke" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-muted-foreground group-hover/icon:text-primary transition-colors"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="tel:+1234567890" style="color: black;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="keke" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-6 h-6 text-primary-foreground"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            </div>
+           </div>
+           <div class="press">
+            <div class="image">
+                <img src="Michael.jpeg" alt="Michael" class="mich">
+            </div>
+            <div class="base">
+            <p style="font-size: 18px; font-weight: bold; margin: 0;">David Richardson</p>
+            <p style="font-size: 15px; font-weight: bold; margin: 5px 0px 0px 0px; color: #0473aa;">CEO & Founder</p>
+            <p style="font-size: 14px;  margin: 5px 0px 0px 0px; color: #444">International Fraud Recovery</p>
+        </div>
+        <hr class="line">
+        <div style="display: flex; flex-direction: row; padding: 0px 15px 15px 15px; gap: 15px; align-items: center;">
+            <a style="color: black" href="mailto:testtext@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"  class="keke" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-muted-foreground group-hover/icon:text-primary transition-colors"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="tel:+1234567890" style="color: black;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="keke" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-6 h-6 text-primary-foreground"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            </div>
+           </div>
+           <div class="press">
+            <div class="image">
+                <img src="Michael.jpeg" alt="Michael" class="mich">
+            </div>
+            <div class="base">
+            <p style="font-size: 18px; font-weight: bold; margin: 0;">David Richardson</p>
+            <p style="font-size: 15px; font-weight: bold; margin: 5px 0px 0px 0px; color: #0473aa;">CEO & Founder</p>
+            <p style="font-size: 14px;  margin: 5px 0px 0px 0px; color: #444">International Fraud Recovery</p>
+        </div>
+        <hr class="line">
+        <div style="display: flex; flex-direction: row; padding: 0px 15px 15px 15px; gap: 15px; align-items: center;">
+            <a style="color: black" href="mailto:testtext@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"  class="keke" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-muted-foreground group-hover/icon:text-primary transition-colors"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="tel:+1234567890" style="color: black;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="keke" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-6 h-6 text-primary-foreground"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            </div>
+           </div>
+           <div class="press">
+            <div class="image">
+                <img src="Michael.jpeg" alt="Michael" class="mich">
+            </div>
+            <div class="base">
+            <p style="font-size: 18px; font-weight: bold; margin: 0;">David Richardson</p>
+            <p style="font-size: 15px; font-weight: bold; margin: 5px 0px 0px 0px; color: #0473aa;">CEO & Founder</p>
+            <p style="font-size: 14px;  margin: 5px 0px 0px 0px; color: #444">International Fraud Recovery</p>
+        </div>
+        <hr class="line">
+        <div style="display: flex; flex-direction: row; padding: 0px 15px 15px 15px; gap: 15px; align-items: center;">
+            <a style="color: black" href="mailto:testtext@gmail.com"><svg xmlns="http://www.w3.org/2000/svg"  class="keke" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-muted-foreground group-hover/icon:text-primary transition-colors"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            </a>
+            <a href="tel:+1234567890" style="color: black;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="keke" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-6 h-6 text-primary-foreground"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </a>
+            </div>
+           </div>
+        </div>
+
+        </div>
+        <div class="seventh-cont" id="seventh-cont">
+            <div class="fl">
+                <div class="fa">
+                    <div class="f">
+                        <div class="logo">
+                            <h3 style="color: white; margin: 0;">GR</h3>
+                        </div>
+                        <h3 style="margin-left: 10px; color: black;">Global Recovery Partners</h3>
+                    </div>
+                    <p style="color: #444; margin-top: 10px;">
+                        Leading the industry in professional financial recovery services worldwide.
+                    </p>
+                </div>
+                <div class="fa">
+                    <h3 style="color: black; margin: 3px;">Services</h3>
+                    <ul style="list-style: none; padding: 0; color: #444;">
+                        <li onclick="window.location.href='Global Recovery Partners.html#third-cont'">Debt Recovery</li>
+                        <li onclick="window.location.href='Global Recovery Partners.html#third-cont'">Asset Recovery</li>
+                        <li onclick="window.location.href='Global Recovery Partners.html#third-cont'">Fraud Investigation</li>
+                        <li onclick="window.location.href='Global Recovery Partners.html#third-cont'">Legal Support</li>
+                    </ul>
+                </div>
+                <div class="fa">
+                    <h3 style="color: black; margin: 3px;">Company</h3>
+                    <ul style="list-style: none; padding: 0; color: #444;">
+                        <li class="lulu" onclick="window.location.href='Global Recovery Partners.html#fourth-cont'">About Us</li>
+                        <li class="lulu" >Our Team</li>
+                        <li class="lulu" onclick="window.location.href='Global Recovery Partners.html#fourth-cont'">Careers</li>
+                        <li class="lulu" onclick="window.location.href='Global Recovery Partners.html#third-cont'">Case Studies</li>
+                    </ul>
+                </div>
+                <div class="fa">
+                    <h3 style="color: black; margin: 3px;">Contact</h3>
+                    <ul style="list-style: none; padding: 0; color: #444;">
+                        <div style="display: flex; gap: 10px; margin: 5px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" style="color: #03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-4 h-4 text-primary"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <li>+1 (800) 555-0123</li>
+                        </div>
+                        <div style="display: flex; gap: 10px; margin: 5px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" style="color: #03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-4 h-4 text-primary"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                        <li>recovery@grpartners.com</li>
+                    </div>
+                    <div style="display: flex; gap: 10px; margin: 5px;">
+                    <svg xmlns="http://www.w3.org/2000/svg" style="color: #03547c;" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-4 h-4 text-primary"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <li>New York, NY</li>
+                    </div>
+                    </ul>
+                </div>
+            </div>
+            <div class="viza"></div>
+            <p style="color: #444; font-size: 14px; margin-top: 20px;">
+                © 2024 Global Recovery Partners. All rights reserved.
+            </p>
+        </div>
+</body>
+</html>
